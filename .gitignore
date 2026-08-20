@@ -16,3 +16,8 @@ local.properties
 
 # SpecWeaver agent definitions — local tooling, not part of the app
 agents/
+
+# SpecWeaver inputs — these live in SpecWeaver (Views + Vault), not in this repo.
+# Public repo: no Markdown is published from here.
+*.md
+/design-files/
